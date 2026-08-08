@@ -74,5 +74,4 @@ The dataset was cleaned before analysis by:
 
 
 
-```bash
-pip install -r requirements.txt
+
