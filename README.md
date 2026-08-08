@@ -72,10 +72,7 @@ The dataset was cleaned before analysis by:
 
 7. January had the highest number of titles added to Netflix compared with the other months.
 
-## How to Run
 
-1. Clone or download this repository.
-2. Install the required Python libraries:
 
 ```bash
 pip install -r requirements.txt
